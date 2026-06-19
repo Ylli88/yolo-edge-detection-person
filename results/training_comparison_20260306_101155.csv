@@ -1,0 +1,11 @@
+Model,mAP50,mAP50-95,Precision,Recall,Data YAML Path
+gray,0.9645,0.6896,0.9597,0.9015,dataset_versions/dataset_yolo_gray/data.yaml
+gray_diag1,0.9538,0.6363,0.9311,0.8725,dataset_versions/dataset_yolo_gray_diag1_delta1/data.yaml
+gray_diag2,0.9480,0.6672,0.9698,0.8736,dataset_versions/dataset_yolo_gray_diag2_delta1/data.yaml
+gray_enh_diag1,0.9732,0.6921,0.9478,0.9240,dataset_versions/dataset_yolo_gray_enh_diag1_delta1/data.yaml
+gray_enh_diag2,0.9738,0.6919,0.9684,0.9117,dataset_versions/dataset_yolo_gray_enh_diag2_delta1/data.yaml
+rgb,0.9726,0.6983,0.9613,0.9185,dataset_versions/dataset_yolo_rgb/data.yaml
+rgb_diag1,0.9528,0.6560,0.9446,0.8681,dataset_versions/dataset_yolo_rgb_diag1_delta1/data.yaml
+rgb_diag2,0.9532,0.6756,0.9545,0.8744,dataset_versions/dataset_yolo_rgb_diag2_delta1/data.yaml
+rgb_enh_diag1,0.9711,0.6862,0.9290,0.9236,dataset_versions/dataset_yolo_rgb_enh_diag1_delta1/data.yaml
+rgb_enh_diag2,0.9642,0.7030,0.9411,0.9236,dataset_versions/dataset_yolo_rgb_enh_diag2_delta1/data.yaml

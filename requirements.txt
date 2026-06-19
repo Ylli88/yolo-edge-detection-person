@@ -1,0 +1,18 @@
+# Core dependencies
+opencv-python>=4.5.0
+numpy>=1.21.0
+ultralytics>=8.0.0
+scikit-learn>=1.0.0
+
+# PyTorch with CUDA support (choose based on your CUDA version)
+# For CUDA 12.1:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# 
+# For CUDA 11.8:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# For CPU only (no GPU):
+# pip install torch torchvision torchaudio
+#
+# Check your CUDA version with: nvidia-smi
+# Visit https://pytorch.org/get-started/locally/ for more options
